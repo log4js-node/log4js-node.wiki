@@ -1,4 +1,4 @@
-* [Contributing](Contributing)
-* [Appenders](Appenders)
-* [Connect/Express logger](Connect-Logger)
+* [Contributing](wiki/Contributing)
+* [Appenders](wiki/Appenders)
+* [Connect/Express logger](wiki/Connect-Logger)
 

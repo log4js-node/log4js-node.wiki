@@ -1,1 +1,0 @@
-Welcome to the log4js-node wiki!

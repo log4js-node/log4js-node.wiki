@@ -4,6 +4,7 @@ Options:
 * `recipients` - comma separated list of email recipients,
 * `sender` - sender of all emails (defaults to transport user),
 * `subject` - subject of all email messages (defaults to first event's message),
+* `sendInterval` - the time in seconds between sending attempts (defaults to 0); all events are buffered and sent in one email during this time; if 0 then every event sends an email
 * `transport` - e-mail transport; see [andris9/Nodemailer](https://github.com/andris9/Nodemailer) documentation for list of available transports.
 
 Example configuration:

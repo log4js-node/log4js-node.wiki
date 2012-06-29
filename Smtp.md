@@ -1,4 +1,5 @@
 Sends logging events using e-mail (various transports). Uses [andris9/Nodemailer](https://github.com/andris9/Nodemailer) module.
+
 Options:
 * `recipients` - comma separated list of email recipients,
 * `sender` - sender of all emails (defaults to transport user),

@@ -7,7 +7,7 @@ Options:
 
 Example configuration:
 
-{
+	{
 	"appenders": [{
 		"type": "smtp",
 		"recipients": "foo@bar.com",
@@ -23,4 +23,4 @@ Example configuration:
 			}
 		}
 	}]
-}
+	}

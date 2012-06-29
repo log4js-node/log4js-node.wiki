@@ -6,21 +6,22 @@ Options:
 * `transport` - e-mail transport; see [andris9/Nodemailer](https://github.com/andris9/Nodemailer) documentation for list of available transports.
 
 Example configuration:
-
-	{
-		"appenders": [{
-			"type": "smtp",
-			"recipients": "foo@bar.com",
-			"sendInterval": 60,
-			"transport": "SMTP",
-			"SMTP": {
-				"host": "smtp.gmail.com",
-				"secureConnection": true,
-				"port": 465,
-				"auth": {
-					"user": "foo@bar.com",
-					"pass": "bar_foo"
-				}
-			}
-		}]
-	}
+```json
+{ "appenders": [
+    {
+        "type": "smtp",
+        "recipients": "foo@bar.com",
+        "sendInterval": 60,
+        "transport": "SMTP",
+        "SMTP": {
+            "host": "smtp.gmail.com",
+            "secureConnection": true,
+            "port": 465,
+            "auth": {
+                "user": "foo@bar.com",
+                "pass": "bar_foo"
+            }
+        }
+    }
+] }
+```

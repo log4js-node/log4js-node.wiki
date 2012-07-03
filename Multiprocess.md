@@ -57,5 +57,3 @@ This was mainly created for [cluster](https://github.com/LearnBoost/cluster), bu
       .use(cluster.pidfiles('run/pids'))
       .listen(3000);
 ```
-
-**Known issues:** the multiprocess clients create a new socket connection for each log message, which is quite inefficient. It can also result in log messages appearing out of order.

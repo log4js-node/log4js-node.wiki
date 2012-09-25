@@ -2,7 +2,7 @@ The core appenders are:
 
 * [Console](Console)
 * [File](File)
-* [DateFile](Date Rolling File)
+* [DateFile](Date rolling file appender)
 * [SMTP](SMTP)
 * [hook.io](hook.io)
 * [GELF](GELF)

@@ -29,3 +29,13 @@ app.configure(function() {
   app.use(log4js.connectLogger(logger, { level: log4js.levels.INFO, format: ':method :url' }));
 });
 ```
+
+Added automatic level detection to connect-logger, depends on http status response, compatible with express 3.x.
+
+* http responses 3xx, level = WARN
+* http responses 4xx & 5xx, level = ERROR
+* else, level = INFO
+
+```javascript
+  app.use(log4js.connectLogger(logger, { level: 'auto' }));
+```

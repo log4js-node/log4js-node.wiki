@@ -3,7 +3,8 @@ This appender will log to a file, moving old log messages to timestamped files a
     { "appenders": [ {
         "type": "dateFile",
         "filename": "blah.log",
-        "pattern": "-yyyy-MM-dd"
+        "pattern": "-yyyy-MM-dd",
+        "alwaysIncludePattern": false
       } ]
     }
 

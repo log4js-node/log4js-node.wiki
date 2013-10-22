@@ -1,0 +1,40 @@
+Layout defines the way how a log record is rendered. log4js supports these layouts:
+
+* messagePassThrough
+* basic
+* colored
+* coloured
+* pattern
+
+It can be set via `layout.type` property. Pattern layout also accepts custom pattern string, that may include specifiers:
+
+* `%r` - time in toLocaleTimeString format
+* `%p` - log level
+* `%c` - log category
+* `%h` - hostname
+* `%m` - log data
+* `%d` - date in various formats
+* `%%` - %
+* `%n` - newline
+* `%x{<tokenname>}` - add dynamic tokens to your log. Tokens are specified in the tokens parameter
+* `%[` and `%]` - define a colored bloc
+
+Here is an example configuration:
+```javascript
+{
+  appenders: [
+    {
+      type: 'console',
+      layout: {
+        type: 'pattern',
+        pattern: "[%r] [%[%5.5p%]] - %m%n"
+      }
+    }
+  ]
+}
+```
+
+That yields log messages like this:
+```
+[15:43:49] [ INFO] - foo
+```

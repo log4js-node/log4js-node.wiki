@@ -1,1 +1,0 @@
-The "maxLogSize" setting breaks appending to a log file, it blanks it on startup :\

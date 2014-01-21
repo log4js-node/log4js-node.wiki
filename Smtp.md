@@ -27,5 +27,3 @@ Example configuration:
     }
 ] }
 ```
-
-By default this appender uses the ObjectLayout. It's a new layout that is primarly used for Loggly where it doesn't make sense to format a log line, because Loggly indexes the values of all properties of the object.

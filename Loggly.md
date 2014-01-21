@@ -39,8 +39,9 @@ log4js.configure({
     }
   ]
 });
-```
+
 var logger = log4js.getLogger("cheese");
 logger.info("Test log message info");
 logger.debug("Test log message debug");
 logger.error("Test log message error");
+```

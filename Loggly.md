@@ -1,4 +1,4 @@
-Sends logging events to loggly using the [node-loggly](https://github.com/nodejitsu/node-loggly) module.
+Sends logging events to Loggly using the [node-loggly](https://github.com/nodejitsu/node-loggly) module.
 
 Options:
 * `token` - Loggly customer token - https://www.loggly.com/docs/api-sending-data/ ,

@@ -2,7 +2,7 @@ Sends logging events to Loggly using the [node-loggly](https://github.com/nodeji
 
 Options:
 * `token` - Loggly customer token - https://www.loggly.com/docs/api-sending-data/ ,
-* `subdomain` - Loggly customer subdomain (use *abc* for abs.loggly.com),
+* `subdomain` - Loggly customer subdomain (use *abc* for abc.loggly.com),
 * `tags` - an array of strings to help segment your data & narrow down search results in Loggly,
 
 Example configuration:

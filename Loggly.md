@@ -33,8 +33,8 @@ log4js.configure({
     },
     {
       type      : 'loggly',
-      token     : 'd68a4e10-b720-4fb0-892e-7d0817cf57ab',
-      subdomain : 'leadstoloyals',
+      token     : '12345678-1234-1234-1234-123456789abc',
+      subdomain : 'abc',
       tags      : ['test'],
       category  : 'cheese'
     }

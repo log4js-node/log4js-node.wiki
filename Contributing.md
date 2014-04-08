@@ -6,4 +6,4 @@ I love pull requests, and I need all the help I can get. However, there are a fe
 1. Don't bump the npm version - yours may not be the only feature that makes it into a version, and you don't know when your pull request may get merged (the version may have changed by then).
 
 ## Contributors
-[People who have helped so far](https://github.com/nomiddlename/log4js-node/graphs/contributors) - these are just the people whose commits I've accepted. There are lots of people who've helped by submitting bug reports or pull requests that I haven't merged, but I have used their ideas to implement a different way. Thanks to you all. This library also owes a huge amount to the [original log4js project](http://log4js.berlios.de/).
+[People who have helped so far](https://github.com/nomiddlename/log4js-node/graphs/contributors) - these are just the people whose commits I've accepted. There are lots of people who've helped by submitting bug reports or pull requests that I haven't merged, but I have used their ideas to implement a different way. Thanks to you all. This library also owes a huge amount to the [original log4js project](https://github.com/stritti/log4js).

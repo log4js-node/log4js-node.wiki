@@ -39,7 +39,7 @@ That yields log messages like this:
 [15:43:49] [ INFO] - foo
 ```
 
-And another example using ISO8601 time and left justified level plus category:
+And another example using ISO8601 time, left justified level with color, category, and no extra new line:
 ```javascript
 {
   appenders: [
@@ -47,7 +47,7 @@ And another example using ISO8601 time and left justified level plus category:
       type: 'console',
       layout: {
         type: 'pattern',
-        pattern: "%d{ABSOLUTE} %-5p% %c %m"
+        pattern: "%d{ABSOLUTE} %[%-5p%] %c %m"
       }
     }
   ]

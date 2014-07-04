@@ -38,3 +38,24 @@ That yields log messages like this:
 ```
 [15:43:49] [ INFO] - foo
 ```
+
+And another example using ISO8601 time and left justified level plus category:
+```javascript
+{
+  appenders: [
+    {
+      type: 'console',
+      layout: {
+        type: 'pattern',
+        pattern: "%d{ABSOLUTE} %-5p% %c %m"
+      }
+    }
+  ]
+}
+```
+
+That yields log messages like this:
+```
+13:24:04.776 INFO  - MyCategory foo
+13:24:04.778 ERROR - MyCategory bar
+```

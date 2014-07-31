@@ -1,4 +1,4 @@
-To configure the initial levels for the specific categories use *levels* attribute of the configuration:
+To configure the initial levels for the specific categories use **levels** attribute of the configuration:
 {{{
 {
     "appenders": [

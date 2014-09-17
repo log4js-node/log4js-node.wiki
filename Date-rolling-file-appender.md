@@ -19,3 +19,5 @@ The following strings are recognised in the pattern:
 * ss - seconds
 * SSS - milliseconds (although I'm not sure you'd want to roll your logs every millisecond)
 * O - timezone (capital letter o)
+
+Note that a new file is started whenever the pattern for the current log entry differs from that of the previous log entry. 

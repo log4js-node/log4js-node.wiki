@@ -4,6 +4,7 @@ Options:
 * `token` - Loggly customer token - https://www.loggly.com/docs/api-sending-data/ ,
 * `subdomain` - Loggly customer subdomain (use *abc* for abc.loggly.com),
 * `tags` - an array of strings to help segment your data & narrow down search results in Loggly*
+* `json`- enable JSON logging by setting 'json: true'
 
 Example configuration:
 ```javascript
@@ -13,12 +14,13 @@ Example configuration:
       token     : "12345678-1234-1234-1234-123456789abc",
       subdomain : "abc",
       tags      : ["test"],
-      category  : "cheese"
+      category  : "cheese",
+      json      : true
     }
 ] }
 ```
 
-By default this appender doesn't use one of the layouts, beacuse they are itended to format a line for human reading.
+By default this appender doesn't use one of the layouts, because they are intended to format a line for human reading.
 Loggly indexes the values (of all properties of objects) and makes them available for querying.
 
 ##Usage

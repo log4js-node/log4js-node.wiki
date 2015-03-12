@@ -1,5 +1,5 @@
 ```coffee
-o = socket.io
+io = socket.io
 
 log4js = require 'log4js'
 

@@ -4,11 +4,11 @@ This appender will log to a file, moving old log messages to timestamped files a
         "type": "dateFile",
         "filename": "blah.log",
         "pattern": "-yyyy-MM-dd",
-        "alwaysIncludePattern": true
+        "alwaysIncludePattern": false
       } ]
     }
 
-Then initial logging would create a file called "blah.log". At midnight, the current "blah.log" file would be renamed to "blah.log-2012-09-26" (for example), and a new "blah.log" file created. (Question: isn't this the behaviour if `alwaysIncludePattern` is *false*?)
+Then initial logging would create a file called "blah.log". At midnight, the current "blah.log" file would be renamed to "blah.log-2012-09-26" (for example), and a new "blah.log" file created.
 
 The following strings are recognised in the pattern:
 * yyyy - the full year, use yy for just the last two digits

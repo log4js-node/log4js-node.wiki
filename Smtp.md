@@ -15,7 +15,7 @@ Example configuration:
         "sendInterval": 60,
         "SMTP": {
             "host": "smtp.gmail.com",
-            "secureConnection": true,
+            "secure": true,
             "port": 465,
             "auth": {
                 "user": "foo@bar.com",
@@ -40,7 +40,7 @@ Most likely you only want to get mails for the fatal, error and warn logging lev
             "sendInterval": 60,
             "SMTP": {
                 "host": "smtp.gmail.com",
-                "secureConnection": true,
+                "secure": true,
                 "port": 465,
                 "auth": {
                     "user": "foo@bar.com",

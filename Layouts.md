@@ -59,3 +59,12 @@ That yields log messages like this:
 13:24:04.776 INFO  - MyCategory foo
 13:24:04.778 ERROR - MyCategory bar
 ```
+
+## Date formats
+
+Following date format specifiers  are currently supported:
+
+* `%d{ISO8601}`
+* `%d{ISO8601_WITH_TZ_OFFSET}`
+* `%d{ABSOLUTE}`
+* `%d{DATE}`

@@ -1,5 +1,5 @@
 To configure the initial levels for the specific categories use **levels** attribute of the configuration:
-{{{
+```
 {
     "appenders": [
         {
@@ -16,4 +16,15 @@ To configure the initial levels for the specific categories use **levels** attri
         "category2": "DEBUG"
     }
 }
-}}}
+```
+
+Possible values for the levels are:
+
+* `ALL`
+* `TRACE`
+* `DEBUG`
+* `INFO`
+* `WARN`
+* `ERROR`
+* `FATAL`
+* `OFF`

@@ -9,7 +9,8 @@ An appender for clustered environments with support for multiple appenders.
                     // Adding only one, "clustered" appender. 
                     type: "clustered",
 
-                    // Add as many "normal" appenders as you like. They will all be used once the "clustered" master appender receives a loggingEvent
+                    // Add as many "normal" appenders as you like. 
+                    // They will all be used once the "clustered" master appender receives a loggingEvent
                     appenders: [
                         { type: 'console' },
                         { type: 'file', filename: "log.log", maxLogSize: 10000000, backups: 10 },
@@ -29,15 +30,10 @@ An appender for clustered environments with support for multiple appenders.
 
     } else {
 
-        // Init worker loggers
+        // Init worker loggers, adding only the clustered appender here.
         log4js.configure({
             appenders: [
-                { 
-                    // Note, there again is no "mode" setting as the worker mode is automatically determined from cluster.isWorker
-                    type: "clustered",
-
-                    // Note, we do not add any other appenders here. Every message is sent to master logger.
-                }
+                {type: "clustered"}
             ]
         });
 

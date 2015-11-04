@@ -60,6 +60,38 @@ That yields log messages like this:
 13:24:04.778 ERROR - MyCategory bar
 ```
 
+An example using a custom token to report the namespace, file and line of the logging event. Note the `$depth` variable is fragile, depending on the size of the call stack, which depends on the version of Log4js you are using. For this reason, I suggest we path `layouts.js` to include this useful (but time consuming) feature.
+
+```javascript
+var $depth = 11;
+var config = {
+    appenders: [{
+        type: "console",
+        layout: {
+            type    : "pattern",
+            pattern : "%[%p {%x{ln}} -%]\t%m",
+            tokens: {
+                ln : function() {
+                    // The caller:
+                    return (new Error).stack.split("\n")[$depth]
+                    // Just the namespace, filename, line:
+                    .replace(/^\s+at\s+(\S+)\s\((.+?)([^\/]+):(\d+):\d+\)$/, function (){
+                        return arguments[1] +' '+ arguments[3] +' line '+ arguments[4];
+                        // return arguments[0] +' '+ arguments[2] +' line '+arguments[3]
+                    });
+                }
+            }
+        }
+    }]
+};
+```
+That yields log messages like this:
+```
+INFO {Runner.<anonymous> spec.js line 61} -     ✓ should load
+DEBUG {Importer.module.exports.repopulate Importer.js line 89} -    PATH:  torrents.csv
+
+```
+
 ## Date formats
 
 Following date format specifiers  are currently supported:

@@ -60,6 +60,35 @@ That yields log messages like this:
 13:24:04.778 ERROR - MyCategory bar
 ```
 
+An example using a custom token to report the file and line of the logging event. Note the `$depth` variable is fragile, depending on the size of the call stack, which depends on the version of Log4js you are using. For this reason, I suggest we path `layouts.js` to include this useful (but time consuming) feature.
+
+```javascript
+var $depth = 11;
+{
+    appenders: [{
+        type: "console",
+        layout: {
+            type    : "pattern",
+            pattern : "%[%p (%x{ln}) -%]\t%m",
+            tokens: {
+                ln : function() {
+                    // The caller:
+                    return (new Error).stack.split("\n")[$depth]
+                    // Just the filename, line:
+                    .replace(/^\s+at\s+\/(\w+\/)+(.+?):(\d+).*$/, function (){
+                        return arguments[2] +' line '+arguments[3]
+                    });
+                }
+            }
+        }
+    }]
+};
+```
+That yields log messages like this:
+```
+
+```
+
 ## Date formats
 
 Following date format specifiers  are currently supported:

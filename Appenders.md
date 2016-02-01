@@ -4,6 +4,7 @@ The core appenders are:
 * [File](File)
 * [DateFile](Date rolling file appender)
 * [SMTP](SMTP)
+* [Mailgun](MailGun-Appender)
 * [hook.io](hook.io)
 * [GELF](GELF)
 * [Multiprocess](Multiprocess)

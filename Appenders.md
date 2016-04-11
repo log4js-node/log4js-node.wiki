@@ -3,6 +3,7 @@ The core appenders are:
 * [Console](Console)
 * [File](File)
 * [DateFile](Date rolling file appender)
+* [DateFileSync](Date rolling file appender - with synchronous file output modes)
 * [SMTP](SMTP)
 * [Mailgun](MailGun-Appender)
 * [hook.io](hook.io)

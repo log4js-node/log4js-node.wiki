@@ -1,4 +1,6 @@
 
+### This type will be applicable in versions > 0.6.33
+
 This has the same attributes as [DateFile](Date rolling file appender), but with the added benefit of having a synchronous output ("flush") to the current target file.
 
 The type will need to be stated as:

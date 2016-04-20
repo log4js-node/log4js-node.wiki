@@ -1,4 +1,5 @@
 * [Contributing](wiki/Contributing)
 * [Appenders](wiki/Appenders)
 * [Connect/Express logger](wiki/Connect-Logger)
+* [Koa logger](https://github.com/dominhhai/koa-log4js)
 * [Layouts](wiki/Layouts)

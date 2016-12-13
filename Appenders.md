@@ -11,6 +11,7 @@ The core appenders are:
 * [Multiprocess](Multiprocess)
 * [Loggly](Loggly)
 * [Clustered](Clustered)
+* [logFaces](logFaces)
 
 Appenders can be loaded from anywhere on the require path (`node_modules`, `NODE_PATH`) in two ways. Firstly by explicitly loading them in the code `log4js.loadAppender("some/external/module")` and then referring to them like this: `log4js.addAppender(log4js.appenders["some/external/module"](args))`. Secondly, by using the `type` field in the appender config object / json file:
 ```json

@@ -10,11 +10,13 @@ or
         "type": "logFacesAppender",
         "application": "myApp",
         "remoteHost": "lfs-server.mydomain.net",
-        "port": 10200
+        "port": 55201
       }
 ```
-Make sure your logFaces server has a receiver configured to listen for UDP traffic, and that it accepts json.
-
+Make sure your logFaces server has a receiver configured to listen for UDP traffic, and that it accepts json.  
+This is how UDP receivers should look in logFaces server admin, note the protocol, port number and format.   
+ 
+![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/udp-rx.png)
 
 ### HTTP Appender config
 ```json
@@ -24,3 +26,7 @@ Make sure your logFaces server has a receiver configured to listen for UDP traff
         "url": "http://lfs-server.mydomain.net/logs"
       }
 ```
+
+This is how WEB receivers should look in logFaces server admin, note servlet mapping url part and format.   
+
+![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/servlet-rx.png)

@@ -16,7 +16,7 @@ or
 Make sure your logFaces server has a receiver configured to listen for UDP traffic, and that it accepts json.  
 This is how UDP receivers should look in logFaces server admin, note the protocol, port number and format.   
  
-![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/udp-rx.png)
+![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/udprx.png)
 
 ### HTTP Appender config
 ```json
@@ -29,4 +29,4 @@ This is how UDP receivers should look in logFaces server admin, note the protoco
 
 This is how WEB receivers should look in logFaces server admin, note servlet mapping url part and format.   
 
-![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/servlet-rx.png)
+![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/servletrx.png)

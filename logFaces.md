@@ -13,8 +13,7 @@ or
         "port": 55201
       }
 ```
-Make sure your logFaces server has a receiver configured to listen for UDP traffic, and that it accepts json.  
-This is how UDP receivers should look in logFaces server admin, note the protocol, port number and format.   
+Make sure your logFaces server has a receiver configured to listen for UDP traffic, and that it accepts json. This is how UDP receivers should look in logFaces server admin, note the protocol, port number and format.   
  
 ![UDP receiver](http://www.moonlit-software.com/logfaces/web/images/external/udprx.png)
 

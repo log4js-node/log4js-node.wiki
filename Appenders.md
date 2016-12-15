@@ -1,17 +1,17 @@
 The core appenders are:
 
+* [Clustered](Clustered)
 * [Console](Console)
-* [File](File)
 * [DateFile](Date rolling file appender)
 * [DateFileSync](Date rolling file appender - with synchronous file output modes)
-* [SMTP](SMTP)
-* [Mailgun](MailGun-Appender)
-* [hook.io](hook.io)
+* [File](File)
 * [GELF](GELF)
-* [Multiprocess](Multiprocess)
-* [Loggly](Loggly)
-* [Clustered](Clustered)
+* [hook.io](hook.io)
 * [logFaces](logFaces)
+* [Loggly](Loggly)
+* [Mailgun](MailGun-Appender)
+* [Multiprocess](Multiprocess)
+* [SMTP](SMTP)
 
 Appenders can be loaded from anywhere on the require path (`node_modules`, `NODE_PATH`) in two ways. Firstly by explicitly loading them in the code `log4js.loadAppender("some/external/module")` and then referring to them like this: `log4js.addAppender(log4js.appenders["some/external/module"](args))`. Secondly, by using the `type` field in the appender config object / json file:
 ```json

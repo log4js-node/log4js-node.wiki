@@ -14,6 +14,6 @@ Make sure your logFaces server has a receiver configured to listen for UDP traff
       {
         "type": "logFacesAppender",
         "application": "myApp",
-        "url": "http://lfs-server/logs"
+        "url": "http://lfs-server.mydomain.net/logs"
       }
 ```

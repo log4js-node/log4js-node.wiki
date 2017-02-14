@@ -9,17 +9,9 @@ List of levels:
 * INFO
 * DEBUG
 * TRACE
-* NONE
+* OFF
 
-Levels can be set through the logger itself:
-
-```
-var logger = log4js.getLogger();
-logger.setLevel('WARN');
-```
-
-Or via configuration:
-
+Levels can be set through configuration:
 ```
 log4js.configure({
   appenders: [
@@ -30,3 +22,13 @@ log4js.configure({
   ]
 });
 ```
+
+Or via code:
+
+```
+var logger = log4js.getLogger();
+logger.setLevel('INFO');
+//or equivalent to above:
+logger.setLevel(log4js.levels.INFO); 
+```
+

@@ -12,6 +12,7 @@ It can be set via `layout.type` property. Pattern layout also accepts custom pat
 * `%p` - log level
 * `%c` - log category
 * `%h` - hostname
+* `%z` - process id
 * `%m` - log data
 * `%d` - date in various formats
 * `%%` - %

@@ -4,7 +4,7 @@ This appender will log to a file, moving old log messages to timestamped files a
         "type": "dateFile",
         "filename": "blah.log",
         "pattern": "-yyyy-MM-dd",
-        "alwaysIncludePattern": false
+        "alwaysIncludePattern": true
       } ]
     }
 
@@ -28,7 +28,7 @@ Note that a new file is started whenever the pattern for the current log entry d
       "type":"dateFile",
       "filename":"logs/calibrate.log",      
       "pattern":"-dd--hh.log",
-      "alwaysIncludePattern":false,
+      "alwaysIncludePattern":true,
       "category":"calibrate"
     },
 

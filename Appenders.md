@@ -2,8 +2,8 @@ The core appenders are:
 
 * [Clustered](Clustered)
 * [Console](Console)
-* [DateFile](Date rolling file appender)
-* [DateFileSync](Date rolling file appender - with synchronous file output modes)
+* [DateFile](Date-rolling-file-appender)
+* [DateFileSync](Date-rolling-file-appender---with-synchronous-file-output-modes)
 * [File](File)
 * [GELF](GELF)
 * [hook.io](hook.io)
